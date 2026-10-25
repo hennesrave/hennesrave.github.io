@@ -1,0 +1,63 @@
+---
+---
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Hennes Rave</title>
+  <meta name="description" content="Hennes Rave – postdoctoral researcher in computer science at the University of Münster, working on visualization and computer graphics.">
+  <meta property="og:title" content="Hennes Rave">
+  <meta property="og:description" content="Postdoctoral researcher in computer science at the University of Münster, working on visualization and computer graphics.">
+  <meta property="og:image" content="https://hennesrave.github.io/portrait.jpeg">
+  <meta property="og:url" content="https://hennesrave.github.io/">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <main>
+    <header class="profile">
+      <img class="portrait" src="portrait.jpeg" alt="Portrait of Hennes Rave">
+      <div class="about">
+        <h1>Hennes Rave</h1>
+        <p class="position">Postdoctoral Researcher<br>University of Münster, Germany</p>
+
+        <p class="email"><a href="mailto:hennes.rave@uni-muenster.de">hennes.rave@uni-muenster.de</a></p>
+        <ul class="contact">
+          <li><a href="https://scholar.google.com/citations?user=NbK2R7wAAAAJ&hl=de">Google Scholar</a></li>
+          <li><a href="https://orcid.org/0000-0001-8662-3767">ORCID</a></li>
+          <li><a href="https://github.com/hennesrave">GitHub</a></li>
+          <li><a href="https://www.linkedin.com/in/hennes-rave">LinkedIn</a></li>
+        </ul>
+
+        <div class="bio">
+          <p>
+            I am a postdoctoral researcher in computer science at the University of Münster.
+            I am interested in designing efficient algorithms for geometric problems in visualization and computer
+            graphics. Most recently, I have been exploring optimal transport as a foundation for interactive visual
+            computing.
+          </p>
+          <p>
+            I defended my PhD in computer science at the University of Münster under the supervision of <a
+              href="https://www.uni-muenster.de/VISIX/linsen.shtml">Prof. Lars Linsen</a>, where I developed algorithms
+            for decluttering scatterplots. During my PhD, I spent nine months at the
+            <a href="https://www-ui.is.s.u-tokyo.ac.jp/">IGARASHI Laboratory</a> at the University of Tokyo, hosted by
+            <a href="https://www-ui.is.s.u-tokyo.ac.jp/~takeo/">Prof. Takeo Igarashi</a>.
+          </p>
+        </div>
+      </div>
+    </header>
+
+    <section>
+      <h2>Publications</h2>
+      {% include publications.html %}
+    </section>
+
+    <footer>
+      <p class="muted">Last updated {{ site.time | date: "%B %Y" }}</p>
+    </footer>
+  </main>
+</body>
+
+</html>

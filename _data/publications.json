@@ -1,0 +1,373 @@
+[
+  {
+    "title": "Quantum Cascade Laser-Based Infrared Microspectroscopy for Rapid Pigment Identification Using Derivative Spectroscopy",
+    "authors": [
+      "Lea Tobergte",
+      "Katharina Kronenberg",
+      "Hennes Rave",
+      "Lars Linsen",
+      "Uwe Karst"
+    ],
+    "venue": "Dyes and Pigments",
+    "details": "vol. 259, art. 114420",
+    "year": 2027,
+    "links": {
+      "DOI": "https://doi.org/10.1016/j.dyepig.2026.114420"
+    }
+  },
+  {
+    "title": "ScrapCuts: Fabric Scrap Recomposition with Differentiable Cutline Optimization",
+    "authors": [
+      "Yinfei Qian",
+      "Quentin Becker",
+      "I-Chao Shen",
+      "Masahiro Kono",
+      "Hennes Rave",
+      "Maris Larsson",
+      "Takeo Igarashi"
+    ],
+    "inProceedings": true,
+    "venue": "ACM Symposium on Computational Fabrication",
+    "details": "art. 3",
+    "year": 2026,
+    "links": {
+      "DOI": "https://doi.org/10.1145/3828611.3845647"
+    }
+  },
+  {
+    "title": "Multiresolution Density-Equalizing Transformation for Scatterplots",
+    "authors": [
+      "Hennes Rave",
+      "Vladimir Molchanov",
+      "Yuki Tatsukawa",
+      "Quynh Quang Ngo",
+      "Steffen Frey",
+      "Takeo Igarashi",
+      "Lars Linsen"
+    ],
+    "venue": "IEEE Transactions on Visualization and Computer Graphics",
+    "details": "vol. 32, no. 10, pp. 8258–8272",
+    "year": 2026,
+    "links": {
+      "DOI": "https://doi.org/10.1109/TVCG.2026.3713630"
+    }
+  },
+  {
+    "title": "MIA: A Visual Analytics System for Multimodal Spectral Imaging Data",
+    "authors": [
+      "Hennes Rave",
+      "Katharina Kronenberg",
+      "Hannes Gödde",
+      "Lea Tobergte",
+      "Michael Holtkamp",
+      "Julia Werner",
+      "Peter Bohrer",
+      "Fabian Lohöfer",
+      "Rickmer Braren",
+      "David Clases",
+      "Uwe Karst",
+      "Lars Linsen"
+    ],
+    "venue": "Computers & Graphics",
+    "details": "vol. 139, art. 104727",
+    "year": 2026,
+    "links": {
+      "DOI": "https://doi.org/10.1016/j.cag.2026.104727",
+      "arXiv": "https://doi.org/10.48550/arXiv.2606.00874"
+    }
+  },
+  {
+    "title": "Improving Low-Vision Chart Accessibility via On-Cursor Visual Context",
+    "authors": [
+      "Yotam Sechayk",
+      "Hennes Rave",
+      "Max Rädler",
+      "Mark Colley",
+      "Zhongyi Zhou",
+      "Ariel Shamir",
+      "Takeo Igarashi"
+    ],
+    "inProceedings": true,
+    "venue": "CHI Conference on Human Factors in Computing Systems",
+    "details": "art. 507",
+    "year": 2026,
+    "links": {
+      "DOI": "https://doi.org/10.1145/3772318.3791165",
+      "arXiv": "https://doi.org/10.48550/arXiv.2603.02498"
+    }
+  },
+  {
+    "title": "Fast Time-Varying Contiguous Cartograms Using Integral Images",
+    "authors": [
+      "Vladimir Molchanov",
+      "Hennes Rave",
+      "Lars Linsen"
+    ],
+    "venue": "Preprint",
+    "details": "arXiv:2604.13880",
+    "year": 2026,
+    "links": {
+      "DOI": "https://doi.org/10.48550/arXiv.2604.13880"
+    }
+  },
+  {
+    "title": "A Decluttering Lens for Scatterplots",
+    "authors": [
+      "Vladimir Molchanov*",
+      "Hennes Rave*",
+      "Lars Linsen"
+    ],
+    "inProceedings": true,
+    "venue": "IEEE Visualization and Visual Analytics",
+    "details": "pp. 126–130",
+    "year": 2025,
+    "notes": [
+      "*These authors contributed equally to this work"
+    ],
+    "links": {
+      "DOI": "https://doi.org/10.1109/VIS60296.2025.00031"
+    }
+  },
+  {
+    "title": "SiGrid: Gridifying Scatterplots With Sector-Based Regularization and Hagrid",
+    "authors": [
+      "René Cutura",
+      "Hennes Rave",
+      "Quynh Quang Ngo",
+      "Vladimir Molchanov",
+      "Lars Linsen",
+      "Daniel Weiskopf",
+      "Michael Sedlmair"
+    ],
+    "inProceedings": true,
+    "venue": "IEEE Visualization and Visual Analytics",
+    "details": "pp. 131–135",
+    "year": 2025,
+    "links": {
+      "DOI": "https://doi.org/10.1109/VIS60296.2025.00032"
+    }
+  },
+  {
+    "title": "Efficient Regularization-Based Normalization for Interactive Multidimensional Data Analysis Without Scaling Artifacts",
+    "authors": [
+      "Vladimir Molchanov",
+      "Hennes Rave",
+      "Lars Linsen"
+    ],
+    "venue": "Journal of WSCG",
+    "details": "vol. 33, no. 1, pp. 43–52",
+    "year": 2025,
+    "links": {
+      "DOI": "https://doi.org/10.24132/JWSCG.2025-5"
+    }
+  },
+  {
+    "title": "De-Cluttering Scatterplots With Integral Images",
+    "authors": [
+      "Hennes Rave",
+      "Vladimir Molchanov",
+      "Lars Linsen"
+    ],
+    "venue": "IEEE Transactions on Visualization and Computer Graphics",
+    "details": "vol. 31, no. 4, pp. 2114–2126",
+    "year": 2025,
+    "links": {
+      "DOI": "https://doi.org/10.1109/TVCG.2024.3381453",
+      "arXiv": "https://doi.org/10.48550/arXiv.2408.06513"
+    }
+  },
+  {
+    "title": "Graph Guide: 低視力者支援のためのセマンティックFocus+Contextグラフ表示",
+    "authors": [
+      "Yotam Sechayk",
+      "Yuan Li",
+      "Hennes Rave",
+      "Mark Colley",
+      "Ariel Shamir",
+      "Takeo Igarashi"
+    ],
+    "inProceedings": true,
+    "venue": "Workshop on Interactive Systems and Software",
+    "year": 2025,
+    "notes": [
+      "Best Paper Award"
+    ],
+    "links": {}
+  },
+  {
+    "title": "Exploring High-Dimensional LA-ICP-TOFMS Data With Uniform Manifold Approximation and Projection (UMAP)",
+    "authors": [
+      "Katharina Kronenberg",
+      "Hennes Rave",
+      "Nassim Ghaffari-Tabrizi-Wizsy",
+      "Danae Nyckees",
+      "Matthias Elinkmann",
+      "Dalial Freitak",
+      "Lars Linsen",
+      "Raquel Gonzalez de Vega",
+      "David Clases"
+    ],
+    "venue": "Journal of Analytical Atomic Spectrometry",
+    "details": "vol. 40, no. 12, pp. 3473–3484",
+    "year": 2025,
+    "links": {
+      "DOI": "https://doi.org/10.1039/D5JA00215J"
+    }
+  },
+  {
+    "title": "Rapid Versus Slow Degeneration and Complications of Biomaterials in Patients With Congenital Heart Disease",
+    "authors": [
+      "Armin Darius Peivandi",
+      "Michael Holtkamp",
+      "Hennes Rave",
+      "Lars Linsen",
+      "Sven Martens",
+      "Klaus-Michael Müller",
+      "Uwe Karst",
+      "Sabrina Martens"
+    ],
+    "venue": "Cardiovascular Pathology",
+    "details": "vol. 75, art. 107712",
+    "year": 2025,
+    "links": {
+      "DOI": "https://doi.org/10.1016/j.carpath.2024.107712"
+    }
+  },
+  {
+    "title": "Interactive Visual Analysis of Spatial Sensitivities",
+    "authors": [
+      "Marina Evers",
+      "Simon Leistikow",
+      "Hennes Rave",
+      "Lars Linsen"
+    ],
+    "venue": "IEEE Transactions on Visualization and Computer Graphics",
+    "details": "vol. 31, no. 9, pp. 5101–5115",
+    "year": 2025,
+    "links": {
+      "DOI": "https://doi.org/10.1109/TVCG.2024.3433001",
+      "arXiv": "https://doi.org/10.48550/arXiv.2408.03817"
+    }
+  },
+  {
+    "title": "Uniform Sample Distribution in Scatterplots via Sector-Based Transformation",
+    "authors": [
+      "Hennes Rave",
+      "Vladimir Molchanov",
+      "Lars Linsen"
+    ],
+    "inProceedings": true,
+    "venue": "IEEE Visualization and Visual Analytics",
+    "details": "pp. 156–160",
+    "year": 2024,
+    "links": {
+      "DOI": "https://doi.org/10.1109/VIS55277.2024.00039"
+    }
+  },
+  {
+    "title": "Region-Based Visualization in Hierarchically Clustered Ensemble Volumes",
+    "authors": [
+      "Hennes Rave",
+      "Marina Evers",
+      "Tim Gerrits",
+      "Lars Linsen"
+    ],
+    "inProceedings": true,
+    "venue": "International Symposium on Vision, Modeling, and Visualization",
+    "year": 2024,
+    "notes": [
+      "Derived from my Master's thesis"
+    ],
+    "links": {
+      "DOI": "https://doi.org/10.2312/vmv.20241206"
+    }
+  },
+  {
+    "title": "2022 IEEE Scientific Visualization Contest Winner: Multifield Analysis of Vorticity-Driven Lateral Spread in Wildfire Ensembles",
+    "authors": [
+      "Gabriel Borrelli",
+      "Lars Hagemann",
+      "Jannik Steinkühler",
+      "Adrian Derstroff",
+      "Marina Evers",
+      "Karim Huesmann",
+      "Simon Leistikow",
+      "Hennes Rave",
+      "Reyhaneh Sabbagh Gol",
+      "Lars Linsen"
+    ],
+    "venue": "IEEE Computer Graphics and Applications",
+    "details": "vol. 44, no. 1, pp. 40–49",
+    "year": 2024,
+    "notes": [
+      "2022 IEEE SciVis Contest Winner"
+    ],
+    "links": {
+      "DOI": "https://doi.org/10.1109/MCG.2023.3310298"
+    }
+  },
+  {
+    "title": "A Multimodal View at Cancerous Liver Tissue by Chemical Bioimaging and Image Segmentation Strategies",
+    "authors": [
+      "Katharina Kronenberg",
+      "Julia Werner",
+      "Marten Seeba",
+      "Hennes Rave",
+      "Lars Linsen",
+      "Katja Steiger",
+      "Astrid Jeibmann",
+      "Peter Bohrer",
+      "Philipp Marius Paprottka",
+      "Rickmer Braren",
+      "Fabian Lohöfer",
+      "Uwe Karst"
+    ],
+    "venue": "Preprint",
+    "details": "ChemRxiv, vol. 2023, no. 0925",
+    "year": 2023,
+    "links": {
+      "DOI": "https://doi.org/10.26434/chemrxiv-2023-85hbd"
+    }
+  },
+  {
+    "title": "Multifaceted Visual Analysis of Oceanographic Simulation Ensemble Data",
+    "authors": [
+      "Hennes Rave",
+      "Johannes Fincke",
+      "Steffen Averkamp",
+      "Beate Tangerding",
+      "Luca P. Wehrenberg",
+      "Tim Gerrits",
+      "Karim Huesmann",
+      "Simon Leistikow",
+      "Lars Linsen"
+    ],
+    "venue": "IEEE Computer Graphics and Applications",
+    "details": "vol. 42, no. 4, pp. 80–88",
+    "year": 2022,
+    "notes": [
+      "2020 IEEE SciVis Contest Winner"
+    ],
+    "links": {
+      "DOI": "https://doi.org/10.1109/MCG.2021.3098096"
+    }
+  },
+  {
+    "title": "Axes Bundling and Brushing in Star Coordinates",
+    "authors": [
+      "Hennes Rave",
+      "Vladimir Molchanov",
+      "Lars Linsen"
+    ],
+    "inProceedings": true,
+    "venue": "International Symposium on Vision, Modeling, and Visualization",
+    "year": 2021,
+    "notes": [
+      "Best Paper Award",
+      "Derived from my Bachelor's thesis"
+    ],
+    "links": {
+      "DOI": "https://doi.org/10.2312/vmv.20211365"
+    }
+  }
+]

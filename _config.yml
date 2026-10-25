@@ -1,0 +1,8 @@
+# Jekyll settings, used by GitHub Pages to build the site
+timezone: Europe/Berlin
+
+# Author name highlighted in the publication list
+highlight_author: Hennes Rave
+
+exclude:
+  - README.md
